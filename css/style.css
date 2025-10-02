@@ -1,0 +1,29 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-size: 16px;
+}
+.navbar{
+    background-color:#F5F5DC ;
+    display: flex;
+    justify-content: space-between;
+   
+}
+.logo{
+    padding:10px;
+    margin:10px;
+    text-align: center;
+    font-size: 1.5rem;
+    text-decoration: none;
+    color:#6F4E37;
+}
+
+ul{
+    display:flex;
+    justify-content: flex-end;
+    list-style-type: none;
+    padding:
+}
